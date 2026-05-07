@@ -1,0 +1,72 @@
+{
+    "name": "flarex/flareshield",
+    "description": "Laravel-native AI security framework — protects chatbots, agents, RAG pipelines and tool-calling workflows against prompt injection, jailbreaks, system prompt leakage, RAG injection and unsafe AI output.",
+    "keywords": [
+        "laravel",
+        "ai",
+        "security",
+        "prompt-injection",
+        "jailbreak",
+        "rag",
+        "llm",
+        "chatbot",
+        "guardrails",
+        "flareshield"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/flarex/flareshield",
+    "support": {
+        "issues": "https://github.com/flarex/flareshield/issues",
+        "source": "https://github.com/flarex/flareshield"
+    },
+    "authors": [
+        {
+            "name": "FlareX",
+            "email": "open-source@flarex.dev",
+            "role": "Maintainer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/pipeline": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/events": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0",
+        "mockery/mockery": "^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "FlareX\\FlareShield\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FlareX\\FlareShield\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test:coverage": "vendor/bin/phpunit --coverage-text"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "FlareX\\FlareShield\\FlareShieldServiceProvider"
+            ],
+            "aliases": {
+                "FlareShield": "FlareX\\FlareShield\\Facades\\FlareShield"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
